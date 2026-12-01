@@ -2,10 +2,15 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ArrowUp } from 'lucide-react';
 
+/**
+ * Floating button that fades in once the page is scrolled past 300px
+ * and smooth-scrolls the window back to the top when clicked.
+ */
 const ScrollToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
+    // Show the button only after the user has scrolled down a bit
     const toggleVisibility = () => {
       if (window.scrollY > 300) {
         setIsVisible(true);
