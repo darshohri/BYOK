@@ -1,7 +1,18 @@
+/**
+ * FAQ.jsx
+ *
+ * Frequently-asked-questions section of the landing page. Explains the
+ * bring-your-own-key model, provider routing, and key handling in an
+ * accordion that keeps at most one answer expanded at a time.
+ */
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Plus, Minus } from 'lucide-react';
 
+/**
+ * Single accordion row. Staggers its entrance by index and animates the
+ * answer open/closed through height variants so the layout never jumps.
+ */
 const FAQItem = ({ question, answer, isOpen, onClick, index }) => {
   return (
     <motion.div
@@ -86,6 +97,10 @@ const FAQItem = ({ question, answer, isOpen, onClick, index }) => {
   );
 };
 
+/**
+ * FAQ section. Owns the single openIndex state so opening one question
+ * collapses whichever answer was expanded before.
+ */
 const FAQ = () => {
   const [openIndex, setOpenIndex] = useState(0);
 
