@@ -72,6 +72,7 @@ const FEATURE_SLIDES = [
   },
 ];
 
+// Features section: a coverflow carousel of the product's headline capabilities.
 const Features = () => {
   return (
     <section id="features" style={{ padding: '90px 0 100px 0', background: 'transparent', position: 'relative', overflow: 'hidden' }}>
@@ -96,6 +97,7 @@ const Features = () => {
       }} />
 
       <div className="container">
+        {/* Section heading */}
         <motion.div 
           initial={{ opacity: 0, y: 50, filter: 'blur(8px)' }}
           whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
@@ -109,6 +111,7 @@ const Features = () => {
           </p>
         </motion.div>
 
+        {/* Card carousel */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
