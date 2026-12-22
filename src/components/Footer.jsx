@@ -1,7 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
+// Site footer: wordmark and blurb, then the provider and privacy columns, then the legal links.
 const Footer = ({ onOpenLegal }) => {
+  // Provider names listed in the footer column.
   const supportedProviders = [
     'Google Gemini',
     'Groq LPU™ Engine',
@@ -9,6 +11,7 @@ const Footer = ({ onOpenLegal }) => {
     'Model Benchmark'
   ];
 
+  // Privacy guarantees listed in the footer column.
   const workspacePrivacy = [
     'Key Vault Security',
     'Local-First Encryption',
@@ -97,6 +100,7 @@ const Footer = ({ onOpenLegal }) => {
           <div>
             &copy; {new Date().getFullYear()} BYOK. All rights reserved. Built for sovereign developer speed & privacy.
           </div>
+          {/* Legal buttons open the matching modal in App */}
           <div style={{ display: 'flex', gap: '24px', paddingRight: '70px' }}>
             <button
               onClick={() => onOpenLegal && onOpenLegal('privacy')}
