@@ -3,7 +3,9 @@ import { motion } from 'framer-motion';
 import { Check, X, ArrowRight, ShieldCheck, Zap } from 'lucide-react';
 import StarBorder from './ui/StarBorder';
 
+// Side-by-side comparison of a classic SaaS subscription against running your own keys.
 const WhyBYOK = () => {
+  // Pain points of a traditional subscription workspace.
   const oldSaaS = [
     { text: 'Recurring monthly subscription fees ($20-$50+/mo)' },
     { text: 'Locked into a single provider model or limited tier' },
@@ -12,6 +14,7 @@ const WhyBYOK = () => {
     { text: 'Hidden inference markups and intermediate API routing taxes' }
   ];
 
+  // What the same workflow looks like once the user brings their own keys.
   const byokAdvantage = [
     { text: 'No monthly subscription — pay only your exact provider usage' },
     { text: 'Use your own API keys directly with sovereign governance' },
