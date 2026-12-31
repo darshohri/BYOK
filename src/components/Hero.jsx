@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
+// Landing hero: headline and subhead fading up over the animated dot field.
 const Hero = () => {
   return (
     <section style={{
@@ -14,6 +15,7 @@ const Hero = () => {
     }}>
       {/* Note: All bottom blending gradients and border seams have been excised completely so the dotfield is 100% continuous and seamless! */}
 
+      {/* Centered headline block */}
       <div className="container" style={{ position: 'relative', zIndex: 10, textAlign: 'center', maxWidth: '900px' }}>
         <motion.div
           initial={{ opacity: 0, y: 35, scale: 0.96 }}
@@ -37,6 +39,7 @@ const Hero = () => {
             <span className="text-gradient-purple">Every AI.</span>
           </motion.h1>
 
+          {/* Subhead */}
           <motion.p
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
